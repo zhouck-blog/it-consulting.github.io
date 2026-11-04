@@ -7,3 +7,6 @@ appsettings.Development.json
 *.user
 *.log
 .env
+CHANGES.diff
+COMMIT_MSG.txt
+README.md
